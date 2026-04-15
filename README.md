@@ -1,6 +1,6 @@
 # The Pit
 
-A Paper plugin for a PvP Pit in lobby servers. Players jump in, pick a kit, fight, and respawn instantly.
+A Paper plugin for a PvP Pit. Players jump in, pick a kit, fight, and respawn instantly.
 
 ## Features
 - **Arena Setup**: Define the pit with two corner positions. World-specific and WorldGuard-aware.
