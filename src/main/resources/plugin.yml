@@ -1,0 +1,19 @@
+name: ThePit
+version: '${project.version}'
+main: MCOasis.thePit.ThePit
+api-version: '1.21'
+softdepend:
+  - WorldGuard
+  - WorldEdit
+  - PlaceholderAPI
+
+commands:
+  pit:
+    description: ThePit admin command
+    usage: /pit <subcommand>
+    permission: thepit.admin
+
+permissions:
+  thepit.admin:
+    description: Full access to all ThePit admin commands
+    default: op

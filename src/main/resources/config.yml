@@ -1,0 +1,87 @@
+# ─────────────────────────────────────────────
+# ThePit Configuration
+# ─────────────────────────────────────────────
+pit-world: world
+lobby-region: lobby
+arena:
+  min:
+    world: world
+    x: 0.0
+    y: 60.0
+    z: 0.0
+    yaw: 0.0
+    pitch: 0.0
+  max:
+    world: world
+    x: 20.0
+    y: 80.0
+    z: 20.0
+    yaw: 0.0
+    pitch: 0.0
+respawn:
+  world: world
+  x: 10.0
+  y: 65.0
+  z: 10.0
+  yaw: 0.0
+  pitch: 0.0
+
+entry-blocks: []
+
+no-fall-blocks: []
+
+# Mobs that can be summoned by the Surprise Egg custom item
+surprise-egg-mobs:
+  - zombie
+  - iron_golem
+  - skeleton
+  - llama
+  - fox
+  - polar_bear
+
+stand-locations: []
+
+# ─────────────────────────────────────────────
+# Kit definitions
+# Each kit has:
+#   display-name  – shown on the armor stand and in messages
+#   items         – hotbar items in slots 0-8 (MATERIAL:amount)
+#   helmet/chestplate/leggings/boots/offhand – equipment pieces (MATERIAL)
+#   stand.*       – what the selector armor stand displays (auto-synced from kit)
+# ─────────────────────────────────────────────
+kits:
+  sword:
+    display-name: "Swordsman"
+    items:
+      - "DIAMOND_SWORD:1"
+      - "GOLDEN_APPLE:8"
+    helmet: IRON_HELMET
+    chestplate: IRON_CHESTPLATE
+    leggings: IRON_LEGGINGS
+    boots: IRON_BOOTS
+    offhand: SHIELD
+    stand:
+      main-hand: DIAMOND_SWORD
+      off-hand: SHIELD
+      helmet: IRON_HELMET
+      chestplate: IRON_CHESTPLATE
+      leggings: IRON_LEGGINGS
+      boots: IRON_BOOTS
+
+  axe:
+    display-name: "Axeman"
+    items:
+      - "DIAMOND_AXE:1"
+      - "GOLDEN_APPLE:8"
+    helmet: CHAINMAIL_HELMET
+    chestplate: CHAINMAIL_CHESTPLATE
+    leggings: CHAINMAIL_LEGGINGS
+    boots: CHAINMAIL_BOOTS
+    offhand: SHIELD
+    stand:
+      main-hand: DIAMOND_AXE
+      off-hand: SHIELD
+      helmet: CHAINMAIL_HELMET
+      chestplate: CHAINMAIL_CHESTPLATE
+      leggings: CHAINMAIL_LEGGINGS
+      boots: CHAINMAIL_BOOTS

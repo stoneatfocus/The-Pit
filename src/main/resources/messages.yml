@@ -1,0 +1,75 @@
+# ─────────────────────────────────────────────
+# Messages & Sounds Configuration
+# ─────────────────────────────────────────────
+# Sound format: SOUND_NAME:volume:pitch
+# Set sound to "NONE" to disable.
+# ─────────────────────────────────────────────
+
+# ── Arena Enter / Leave ────────────────────────
+arena:
+  enter-message: "  &6⚔&e&l Entered the Pit &8│ &7Kit: &e&l{kit}"
+  enter-sound: "BLOCK_NOTE_BLOCK_PLING:1.0:1.2"
+  leave-message: "  &8✦&7 You left the Pit."
+  leave-sound: "BLOCK_NOTE_BLOCK_BASS:0.6:0.8"
+
+# ── Kit Selection ──────────────────────────────
+kit:
+  select-message: "  &6»&e&l Kit Selected &8│ &b&l{kit}"
+  select-sound-1: "BLOCK_NOTE_BLOCK_BELL:0.7:0.8"
+  select-sound-2: "BLOCK_NOTE_BLOCK_BELL:0.7:1.2"
+  select-sound-3: "BLOCK_NOTE_BLOCK_CHIME:0.7:1.6"
+
+# ── Death & Kill ───────────────────────────────
+death:
+  # Random taunts — one is picked at random on each death.
+  taunts:
+    - "You got mogged."
+    - "Maybe it's time to put the fries in the bag?"
+    - "That was embarrassing..."
+    - "Skill issue."
+    - "Have you tried clicking faster? Oh wait, it's not 1.8."
+    - "Back to the lobby with you."
+    - "You just got sent to the shadow realm."
+    - "Bro thought he was good."
+    - "Try again... or don't."
+    - "L + ratio + respawned."
+    - "Not your finest moment."
+    - "Do you even PvP, bro?"
+    - "Absolutely destroyed."
+    - "Maybe Minecraft isn't your game."
+    - "Insert coin to continue."
+    - "GG... for the other guy."
+    - "You got folded like a lawn chair."
+    - "That wasn't even close."
+    - "Better luck next life."
+    - "Your armor was purely decorative."
+  taunt-prefix: "  &4☠ "
+  taunt-color: "&c&o"
+  death-sound-1: "ENTITY_PLAYER_HURT:0.6:0.7"
+  death-sound-2: "BLOCK_NOTE_BLOCK_BASS:0.8:0.5"
+  kill-message: "  &6⚔&e&l Kill &8│ &e{victim} &8(&c&l×{streak}&8)"
+  kill-sound: "ENTITY_EXPERIENCE_ORB_PICKUP:0.8:1.4"
+
+# ── Loot Beacon ────────────────────────────────
+loot:
+  pickup-message: "  &a✦ &e&l{item} &7picked up!"
+  pickup-sound: "ENTITY_ITEM_PICKUP:0.8:1.2"
+  cooldown-message: "  &c✦ &7That beacon is on cooldown! &8({seconds}s)"
+  cooldown-sound: "BLOCK_NOTE_BLOCK_BASS:0.5:0.5"
+  respawn-sound: "BLOCK_BEACON_ACTIVATE:0.6:1.4"
+
+# ── Custom Items ───────────────────────────────
+custom-items:
+  dash-pearl-use-sound: "ENTITY_ENDER_PEARL_THROW:1.0:1.5"
+  flame-charge-activate-sound: "ITEM_FIRECHARGE_USE:0.8:1.2"
+  freeze-bomb-throw-sound: "ENTITY_SNOWBALL_THROW:0.8:1.0"
+  freeze-bomb-hit-sound: "BLOCK_GLASS_BREAK:0.8:1.4"
+  surprise-egg-use-sound: "ENTITY_CHICKEN_EGG:1.0:0.8"
+
+# ── Admin Feedback ─────────────────────────────
+admin:
+  pos-set: "  &6⚔&e&l ThePit &8│ &bPosition {num} &aset to &b{loc}"
+  respawn-set: "  &6⚔&e&l ThePit &8│ &aRespawn &7set to &b{loc}"
+  reload: "  &6⚔&e&l ThePit &8│ &aConfiguration reloaded!"
+  tool-given: "  &6⚔&e&l ThePit &8│ &b{tool} &agiven! &eR-click &7= add, &eL-click &7= remove."
+
